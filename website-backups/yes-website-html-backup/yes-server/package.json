@@ -1,0 +1,21 @@
+{
+  "name": "yes-server",
+  "version": "1.0.0",
+  "description": "YES Technology website API and admin dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.1",
+    "helmet": "^8.3.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.2.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.6"
+  }
+}
